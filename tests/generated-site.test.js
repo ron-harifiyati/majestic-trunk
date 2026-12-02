@@ -48,6 +48,23 @@ test('each page has one heading, one canonical and no unresolved template values
   }
  }
 });
+test('every property has a captioned local gallery, a lazy photo viewer without extra photo buttons',()=>{
+ const lodges=JSON.parse(fs.readFileSync('src/data/lodges.json','utf8'));
+ const media=JSON.parse(fs.readFileSync('src/data/media.json','utf8'));
+ for(const l of lodges){
+  const html=fs.readFileSync(`dist/stay/${l.slug}/index.html`,'utf8');
+  assert.ok(l.gallery.length>=6&&l.gallery.length<=8,l.slug);
+  assert.equal((html.match(/data-photo data-photo-width=/g)||[]).length,l.gallery.length,l.slug);
+  assert.doesNotMatch(html,/View all \d+ photos|data-photo-open|stay-gallery-more/,l.slug);
+  assert.ok(html.indexOf('id="overview"')<html.indexOf('id="stay-photos"'),l.slug);
+  assert.ok(html.indexOf('id="stay-photos"')<html.indexOf('id="rooms"'),l.slug);
+  assert.match(html,/<dialog class="stay-photo-dialog"[^>]*aria-labelledby="photo-dialog-title"/);
+  assert.match(html,/<script src="\/assets\/js\/stay-gallery.js" defer>/);
+  assert.doesNotMatch(html,/<img data-photo-image[^>]*\bsrc=/);
+  for(const p of l.gallery){assert.ok(fs.existsSync('dist/assets/img/'+media[p.media].file));assert.ok(p.alt&&p.caption);}
+ }
+ assert.ok(!fs.readFileSync('dist/stay/index.html','utf8').includes('stay-gallery.js'));
+});
 test('known unsuitable source images are excluded from deployment output',()=>{
  for(const file of ['elephant.jpg','elephant-encounter.jpg','zambezi-aerial.jpg'])assert.ok(!fs.existsSync('dist/assets/img/'+file));
 });
@@ -82,7 +99,7 @@ test('stay catalogue has a photo hero, three filters and consistent linked prope
  for(const lodge of lodges){
   const html=fs.readFileSync(`dist/stay/${lodge.slug}/index.html`,'utf8');
   assert.match(html,/Rooms &amp; arrangements/);
-  assert.match(html,/Meals & activities/);
+  assert.match(html,/Meals &amp; activities/);
   assert.match(html,/Getting around/);
   assert.ok(!/<\d/.test(html),'Related cards must use real heading elements');
  }
@@ -159,9 +176,9 @@ test('stay and dining detail actions keep the correct property or venue destinat
   const entries=JSON.parse(fs.readFileSync(`src/data/${dataFile}.json`,'utf8'));
   for(const entry of entries){
    const html=fs.readFileSync(`dist/${route}/${entry.slug}/index.html`,'utf8');
-   const mobile=html.match(/<div class="experience-mobile-action">([\s\S]*?)<\/div>/)[1];
    const panel=html.match(new RegExp(`<aside class="[^\"]*${panelClass}"[^>]*>([\\s\\S]*?)<\\/aside>`))[1];
-   for(const fragment of [mobile,panel]){
+   const actionAreas=route==='stay'?[panel]:[html.match(/<div class="experience-mobile-action">([\s\S]*?)<\/div>/)[1],panel];
+   for(const fragment of actionAreas){
     const url=new URL(entities(fragment.match(/class="btn" href="([^\"]+)"/)[1]),'https://local.test');
     if(route==='stay'){
      assert.equal(url.pathname,'/contact/');assert.equal(url.searchParams.get('interest'),entry.title);

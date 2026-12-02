@@ -83,6 +83,10 @@ for (const [type, arr] of [['experiences', experiences], ['stay', lodges], ['din
     if (type==='stay') {
       ensure(['hotel','resort','lodge','villa'].includes(entry.propertyType), `${entry.slug}: invalid property type`);
       ensure(entry.media, `${entry.slug}: a property photo is required`);
+      ensure(Array.isArray(entry.gallery) && entry.gallery.length>=6 && entry.gallery.length<=8, `${entry.slug}: six to eight gallery photos are required`);
+      ensure(new Set(entry.gallery.map(p=>p.media)).size===entry.gallery.length, `${entry.slug}: duplicate gallery photo`);
+      ensure(entry.gallery.some(p=>p.media===entry.media), `${entry.slug}: hero must be included in gallery count`);
+      for(const p of entry.gallery) ensure(media[p.media] && typeof p.alt==='string' && p.alt.trim() && typeof p.caption==='string' && p.caption.trim(), `${entry.slug}: gallery photo needs media, alt text and a caption`);
       ensure(Array.isArray(entry.cardFeatures) && entry.cardFeatures.length===2 && entry.cardFeatures.every(f=>typeof f==='string' && f.trim()), `${entry.slug}: two short card features are required`);
       for (const key of ['rooms','inclusions','transport']) ensure(entry.comparison && typeof entry.comparison[key]==='string' && entry.comparison[key].trim(), `${entry.slug}: missing comparison ${key}`);
     }
@@ -114,7 +118,7 @@ const layout = ({title, description, content, footerless=false}) => decorateLink
  footer:footerless?'':footer,
  bodyClass:footerless?'recovery-page':content.includes('class="photo-hero ')?'has-photo-hero':'',
  sharedScripts,
- pageScripts:(content.includes('data-secret-sun')?'<script src="/assets/js/404-secret.js" defer></script>':'') + (content.includes('data-enquiry-review')?'<script src="/assets/js/contact-ui.js" defer></script>':'') + (content.includes('data-trip-planner')?'<script src="/assets/js/planner-ui.js" defer></script>':'') + (content.includes('data-dining-directory')?'<script src="/assets/js/dining.js" defer></script>':'') + (content.includes('class="guide-nav"')?'<script src="/assets/js/guide.js" defer></script>':'') + (content.includes('data-experience-carousel')?'<script src="/assets/js/home-carousel.js" defer></script>':content.includes('data-experience-directory')?'<script src="/assets/js/experiences.js" defer></script>':content.includes('data-stay-directory')?'<script src="/assets/js/stays.js" defer></script>':''),
+ pageScripts:(content.includes('data-stay-gallery')?'<script src="/assets/js/stay-gallery.js" defer></script>':'') + (content.includes('data-secret-sun')?'<script src="/assets/js/404-secret.js" defer></script>':'') + (content.includes('data-enquiry-review')?'<script src="/assets/js/contact-ui.js" defer></script>':'') + (content.includes('data-trip-planner')?'<script src="/assets/js/planner-ui.js" defer></script>':'') + (content.includes('data-dining-directory')?'<script src="/assets/js/dining.js" defer></script>':'') + (content.includes('class="guide-nav"')?'<script src="/assets/js/guide.js" defer></script>':'') + (content.includes('data-experience-carousel')?'<script src="/assets/js/home-carousel.js" defer></script>':content.includes('data-experience-directory')?'<script src="/assets/js/experiences.js" defer></script>':content.includes('data-stay-directory')?'<script src="/assets/js/stays.js" defer></script>':''),
 }));
 const list = (arr, fn) => arr.map(fn).join('\n');
 const paras = arr => list(arr, p => `<p>${esc(p)}</p>`);
@@ -238,10 +242,19 @@ const similarEntries = (entries, current, extraScore) => entries.filter(entry=>e
   const score=entry=>Number(entry.group===current.group)*10+entry.tags.filter(tag=>current.tags.includes(tag)).length+extraScore(entry);
   return score(b)-score(a);
 }).slice(0,2);
+const stayGallery = lodge => {
+  const photos=lodge.gallery;
+  const chevron=direction=>`<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="${direction==='left'?'m14 5-7 7 7 7':'m10 5 7 7-7 7'}"/></svg>`;
+  return {
+    galleryHtml:`<section class="experience-copy-section stay-gallery" id="stay-photos" data-stay-gallery aria-labelledby="stay-photos-heading"><div class="stay-gallery-heading"><h2 id="stay-photos-heading">A closer look</h2></div><div class="stay-gallery-grid" style="--stay-photo-thumbnails:${photos.length-1}">${photos.map((p,i)=>`<a class="stay-gallery-photo" data-photo data-photo-width="${media[p.media].width}" data-photo-height="${media[p.media].height}" data-photo-alt="${esc(p.alt)}" data-photo-caption="${esc(p.caption)}" href="/assets/img/${media[p.media].file}" aria-label="Open photo ${i+1} of ${photos.length}: ${esc(p.caption)}">${photo(p.media,p.alt)}<span class="stay-gallery-caption">${esc(p.caption)}</span></a>`).join('')}</div></section>`,
+    galleryDialog:`<dialog class="stay-photo-dialog" data-photo-dialog aria-labelledby="photo-dialog-title"><div class="stay-photo-viewer"><header class="stay-photo-toolbar"><h2 id="photo-dialog-title">${esc(lodge.title)}</h2><span data-photo-count aria-live="polite" aria-atomic="true"></span><button type="button" data-photo-close aria-label="Close photos"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header><div class="stay-photo-stage" data-photo-stage><img data-photo-image alt="Property photograph" width="${media[photos[0].media].width}" height="${media[photos[0].media].height}" decoding="async"><p class="stay-photo-status" data-photo-status role="status"></p></div><footer class="stay-photo-controls"><p data-photo-caption></p><div><button type="button" data-photo-prev aria-label="Previous photo">${chevron('left')}</button><button type="button" data-photo-next aria-label="Next photo">${chevron('right')}</button></div></footer></div></dialog>`,
+  };
+};
+const stayRecommendations=require('./scripts/stay-recommendations')(lodges);
 for (const l of lodges) {
-  const related=similarEntries(lodges,l,entry=>Number(entry.propertyType===l.propertyType)*2);
+  const related=stayRecommendations.get(l.slug);
   write(`stay/${l.slug}/index.html`,layout({title:`${l.title} — Majestic Trunk Expeditions`,description:l.summary,content:fill(T('lodge.html'),{
-    title:esc(l.title),summary:esc(l.summary),category:esc(l.category),heroMedia:heroMedia(l),location:esc(l.location),propertyType:esc({hotel:'Hotel',resort:'Resort',lodge:'Lodge',villa:'Villa / Apartment'}[l.propertyType]),bestFor:esc(l.bestFor),enquiryUrl:enquiry(l.title),bodyHtml:paras(l.body),highlightsHtml:items(l.highlights),planningHtml:planning(l.planning),sourcesHtml:sources(l.sources),reviewed:esc(l.reviewed),relatedCards:list(related,e=>detailRecommendation(e,'stay',e.group===l.group?'Similar setting':'Another place to stay')),comparisonHtml:`<dl>${[['rooms','Rooms & guests'],['inclusions','Meals & activities'],['transport','Getting around']].map(([key,label])=>`<div><dt>${label}</dt><dd>${esc(l.comparison[key])}</dd></div>`).join('')}</dl>`,contextualLinks:contextualLinks(l.slug),
+    title:esc(l.title),summary:esc(l.summary),category:esc(l.category),heroMedia:heroMedia(l),location:esc(l.location),propertyType:esc({hotel:'Hotel',resort:'Resort',lodge:'Lodge',villa:'Villa / Apartment'}[l.propertyType]),bestFor:esc(l.bestFor),enquiryUrl:enquiry(l.title),introText:esc(l.body[0]),remainingBodyHtml:paras(l.body.slice(1)),highlightsHtml:items(l.highlights),planningHtml:planning(l.planning),sourcesHtml:sources(l.sources),reviewed:esc(l.reviewed),relatedCards:list(related,e=>detailRecommendation(e,'stay',e.group===l.group?'Similar setting':'Another place to stay')),arrangementsHtml:`<div>${[['rooms','Rooms & guests'],['inclusions','Meals & activities'],['transport','Getting around']].map(([key,label],i)=>`<details id="${['rooms','meals','getting-around'][i]}"${i===0?' open':''}><summary>${esc(label)}<svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m5 7 5 5 5-5"/></svg></summary><p>${esc(l.comparison[key])}</p></details>`).join('')}</div>`,contextualLinks:contextualLinks(l.slug),...stayGallery(l),
   })}));
 }
 write('eat-drink/index.html',layout({title:'Eat & Drink — Majestic Trunk Expeditions',description:'Explore Victoria Falls restaurants, cafés, Zimbabwean cooking, afternoon tea and bars. Find a setting and meal to suit your day.',content:fill(T('dining-index.html'),{eveningSlides:['the-boma-dining','simunye-theatre','dinner-cruise'].map(slug=>experiences.find(e=>e.slug===slug)).map(e=>`<article class="experience-carousel-slide" data-carousel-slide data-carousel-title="${esc(e.title)}" role="group" aria-roledescription="slide"><a class="experience-carousel-link" href="/experiences/${e.slug}/"><figure>${photo(e.media,e.alt)}</figure><div class="experience-carousel-copy"><span class="experience-carousel-category">${esc(e.category)}</span><h3>${esc(e.title)}</h3><p class="experience-carousel-summary">${esc(e.summary)}</p><p class="experience-carousel-duration">${esc(e.duration)}</p></div></a></article>`).join(''),directoryHtml:diningCatalogue(),diningHeroPhoto:photo('dining-banner','The riverside dining deck at Baines Restaurant',true,true),eveningCards:[['the-boma-dining','Dinner & drums','A Zimbabwean dinner with an interactive drumming programme.'],['simunye-theatre','Live theatre','Storytelling, puppetry, music and dance at Victoria Falls Theatre.'],['dinner-cruise','Dinner on the river','An upper Zambezi outing followed by dinner on board.']].map(([slug,label,description])=>{const e=experiences.find(e=>e.slug===slug);return `<article class="card dining-evening-card"><a class="card-main" href="/experiences/${e.slug}/"><figure>${photo(e.media,e.alt)}</figure><div class="card-body"><span class="dining-category">${label}</span><h3>${esc(e.title)}</h3><p class="card-summary">${description}</p><span class="card-link">Explore experience</span></div></a></article>`;}).join('')})}));
@@ -310,6 +323,12 @@ if (process.argv.includes('--filter-previews')) {
   write(`previews/filters-${number}/index.html`,html);
  }
  console.log('Filter comparisons: /previews/filters-1/ and /previews/filters-2/');
+}
+// Optional accommodation design studies, outside the canonical page inventory.
+if (process.argv.includes('--stay-previews')) {
+ const lodge=lodges.find(l=>l.slug==='palm-river-hotel');
+ require('./scripts/stay-previews')({original:read(path.join(DIST,`stay/${lodge.slug}/index.html`)),lodge,esc,photo,linkIcon,write});
+ console.log('Stay design comparisons: /previews/stays/');
 }
 // A project Pages site lives beneath /repository/ rather than at the domain root.
 // Keep source routes unchanged, and adapt the generated HTML for that deployment.

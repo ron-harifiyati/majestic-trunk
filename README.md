@@ -159,6 +159,13 @@ The image manifest is `src/data/media.json`. It records image files, dimensions,
 source URLs and credits. The generator copies only referenced media and
 excludes the older watermarked, stock-preview and wrong-location images.
 
+Each property in `lodges.json` has an ordered `gallery` of six to eight media
+references, with a caption and alt text for each photograph. Include the hero
+once in that count. The first three photographs form the desktop preview; all
+are available in the mobile strip and photo viewer. Additional property images
+live in `src/assets/img/stays/`, with full-size and 600px WebP variants recorded
+in the image manifest. The viewer loads its full-size photograph when opened.
+
 ## Clean URLs
 
 Public pages use directory URLs, for example `/travel-guide/`, `/contact/` and

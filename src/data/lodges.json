@@ -52,6 +52,48 @@
     "cardFeatures": [
       "Family suites",
       "Safari activities"
+    ],
+    "gallery": [
+      {
+        "media": "old-drift-lodge-gallery-1",
+        "alt": "Standard Suite bedroom at Old Drift Lodge",
+        "caption": "Standard Suite bedroom"
+      },
+      {
+        "media": "old-drift-lodge-gallery-2",
+        "alt": "Family Suite deck and plunge pool at Old Drift Lodge",
+        "caption": "Family Suite deck and plunge pool"
+      },
+      {
+        "media": "old-drift-lodge-gallery-3",
+        "alt": "Lounge overlooking the river at Old Drift Lodge",
+        "caption": "Lounge overlooking the river"
+      },
+      {
+        "media": "old-drift-lodge-gallery-4",
+        "alt": "Outdoor bath at Old Drift Lodge",
+        "caption": "Outdoor bath"
+      },
+      {
+        "media": "old-drift-lodge-gallery-5",
+        "alt": "Star Suite outdoor bed at Old Drift Lodge",
+        "caption": "Star Suite outdoor bed"
+      },
+      {
+        "media": "old-drift-lodge-gallery-6",
+        "alt": "Family Suite sitting area at Old Drift Lodge",
+        "caption": "Family Suite sitting area"
+      },
+      {
+        "media": "old-drift-lodge-gallery-7",
+        "alt": "Riverside deck at Old Drift Lodge",
+        "caption": "Riverside deck"
+      },
+      {
+        "media": "old-drift-lodge",
+        "alt": "Old Drift Lodge · official property photograph",
+        "caption": "Old Drift Lodge"
+      }
     ]
   },
   {
@@ -106,6 +148,38 @@
     "cardFeatures": [
       "Waterhole views",
       "Town shuttle"
+    ],
+    "gallery": [
+      {
+        "media": "victoria-falls-safari-lodge-gallery-1",
+        "alt": "Guest bedroom at Victoria Falls Safari Lodge",
+        "caption": "Guest bedroom"
+      },
+      {
+        "media": "victoria-falls-safari-lodge-gallery-2",
+        "alt": "Swimming pool and terrace at Victoria Falls Safari Lodge",
+        "caption": "Swimming pool and terrace"
+      },
+      {
+        "media": "victoria-falls-safari-lodge-gallery-3",
+        "alt": "Lodge lounge at Victoria Falls Safari Lodge",
+        "caption": "Lodge lounge"
+      },
+      {
+        "media": "victoria-falls-safari-lodge-gallery-4",
+        "alt": "View from the balcony at Victoria Falls Safari Lodge",
+        "caption": "View from the balcony"
+      },
+      {
+        "media": "victoria-falls-safari-lodge-gallery-5",
+        "alt": "Lodge exterior at dusk at Victoria Falls Safari Lodge",
+        "caption": "Lodge exterior at dusk"
+      },
+      {
+        "media": "victoria-falls-safari-lodge",
+        "alt": "Victoria Falls Safari Lodge · official property photograph",
+        "caption": "Victoria Falls Safari Lodge"
+      }
     ]
   },
   {
@@ -165,6 +239,48 @@
     "cardFeatures": [
       "Interconnecting rooms",
       "Spa & pool"
+    ],
+    "gallery": [
+      {
+        "media": "palm-river-hotel-gallery-1",
+        "alt": "Deluxe Room at Palm River Hotel",
+        "caption": "Deluxe Room"
+      },
+      {
+        "media": "palm-river-hotel-gallery-2",
+        "alt": "Villa terrace and private pool at Palm River Hotel",
+        "caption": "Villa terrace and private pool"
+      },
+      {
+        "media": "palm-river-hotel-gallery-3",
+        "alt": "Outdoor dining terrace at Palm River Hotel",
+        "caption": "Outdoor dining terrace"
+      },
+      {
+        "media": "palm-river-hotel-gallery-4",
+        "alt": "Deluxe Suite bathroom at Palm River Hotel",
+        "caption": "Deluxe Suite bathroom"
+      },
+      {
+        "media": "palm-river-hotel-gallery-5",
+        "alt": "Riverside gardens at Palm River Hotel",
+        "caption": "Riverside gardens"
+      },
+      {
+        "media": "palm-river-hotel-gallery-6",
+        "alt": "Spa treatment room at Palm River Hotel",
+        "caption": "Spa treatment room"
+      },
+      {
+        "media": "palm-river-hotel-gallery-7",
+        "alt": "Executive Suite bedroom at Palm River Hotel",
+        "caption": "Executive Suite bedroom"
+      },
+      {
+        "media": "palm-river-hotel",
+        "alt": "Palm River Hotel · official property photograph",
+        "caption": "Palm River Hotel"
+      }
     ]
   },
   {
@@ -220,6 +336,38 @@
     "cardFeatures": [
       "Family rooms",
       "Accessible room options"
+    ],
+    "gallery": [
+      {
+        "media": "inkosi-lodge-gallery-1",
+        "alt": "Guest bedroom at Nkosi Guest Lodge",
+        "caption": "Guest bedroom"
+      },
+      {
+        "media": "inkosi-lodge-gallery-2",
+        "alt": "Swimming pool at dusk at Nkosi Guest Lodge",
+        "caption": "Swimming pool at dusk"
+      },
+      {
+        "media": "inkosi-lodge-gallery-3",
+        "alt": "Communal lounge at Nkosi Guest Lodge",
+        "caption": "Communal lounge"
+      },
+      {
+        "media": "inkosi-lodge-gallery-4",
+        "alt": "Lodge bar at Nkosi Guest Lodge",
+        "caption": "Lodge bar"
+      },
+      {
+        "media": "inkosi-lodge-gallery-5",
+        "alt": "Guest room with freestanding bath at Nkosi Guest Lodge",
+        "caption": "Guest room with freestanding bath"
+      },
+      {
+        "media": "inkosi-lodge",
+        "alt": "Nkosi Guest Lodge · official property photograph",
+        "caption": "Nkosi Guest Lodge"
+      }
     ]
   },
   {
@@ -275,6 +423,38 @@
     "cardFeatures": [
       "Two pools",
       "Day spa"
+    ],
+    "gallery": [
+      {
+        "media": "pioneers-lodge-gallery-1",
+        "alt": "Double guest room at Pioneers Lodge",
+        "caption": "Double guest room"
+      },
+      {
+        "media": "pioneers-lodge-gallery-2",
+        "alt": "Swimming pool and gardens at Pioneers Lodge",
+        "caption": "Swimming pool and gardens"
+      },
+      {
+        "media": "pioneers-lodge-gallery-3",
+        "alt": "Dining room at Pioneers Lodge",
+        "caption": "Dining room"
+      },
+      {
+        "media": "pioneers-lodge-gallery-4",
+        "alt": "En-suite bathroom at Pioneers Lodge",
+        "caption": "En-suite bathroom"
+      },
+      {
+        "media": "pioneers-lodge-gallery-5",
+        "alt": "Twin guest room at Pioneers Lodge",
+        "caption": "Twin guest room"
+      },
+      {
+        "media": "pioneers-lodge",
+        "alt": "Pioneers Lodge · official property photograph",
+        "caption": "Pioneers Lodge"
+      }
     ]
   },
   {
@@ -329,6 +509,48 @@
     "cardFeatures": [
       "Heritage setting",
       "Rooms & suites"
+    ],
+    "gallery": [
+      {
+        "media": "victoria-falls-hotel-gallery-1",
+        "alt": "Classic Room at The Victoria Falls Hotel",
+        "caption": "Classic Room"
+      },
+      {
+        "media": "victoria-falls-hotel-gallery-2",
+        "alt": "Hotel exterior at The Victoria Falls Hotel",
+        "caption": "Hotel exterior"
+      },
+      {
+        "media": "victoria-falls-hotel-gallery-3",
+        "alt": "Restaurant interior at The Victoria Falls Hotel",
+        "caption": "Restaurant interior"
+      },
+      {
+        "media": "victoria-falls-hotel-gallery-4",
+        "alt": "Stables Signature Wing bedroom at The Victoria Falls Hotel",
+        "caption": "Stables Signature Wing bedroom"
+      },
+      {
+        "media": "victoria-falls-hotel-gallery-5",
+        "alt": "Presidential Suite bathroom at The Victoria Falls Hotel",
+        "caption": "Presidential Suite bathroom"
+      },
+      {
+        "media": "victoria-falls-hotel-gallery-6",
+        "alt": "Corridor lounge at The Victoria Falls Hotel",
+        "caption": "Corridor lounge"
+      },
+      {
+        "media": "victoria-falls-hotel-gallery-7",
+        "alt": "View towards Victoria Falls Bridge at The Victoria Falls Hotel",
+        "caption": "View towards Victoria Falls Bridge"
+      },
+      {
+        "media": "victoria-falls-hotel",
+        "alt": "The Victoria Falls Hotel · official property photograph",
+        "caption": "The Victoria Falls Hotel"
+      }
     ]
   },
   {
@@ -384,6 +606,48 @@
     "cardFeatures": [
       "Private plunge pools",
       "Family tents"
+    ],
+    "gallery": [
+      {
+        "media": "victoria-falls-river-lodge-gallery-1",
+        "alt": "Luxury Tented Suite bedroom at Victoria Falls River Lodge",
+        "caption": "Luxury Tented Suite bedroom"
+      },
+      {
+        "media": "victoria-falls-river-lodge-gallery-2",
+        "alt": "Luxury Tented Suite deck and plunge pool at Victoria Falls River Lodge",
+        "caption": "Luxury Tented Suite deck and plunge pool"
+      },
+      {
+        "media": "victoria-falls-river-lodge-gallery-3",
+        "alt": "Family Suite second bedroom at Victoria Falls River Lodge",
+        "caption": "Family Suite second bedroom"
+      },
+      {
+        "media": "victoria-falls-river-lodge-gallery-4",
+        "alt": "Luxury Tented Suite bathroom at Victoria Falls River Lodge",
+        "caption": "Luxury Tented Suite bathroom"
+      },
+      {
+        "media": "victoria-falls-river-lodge-gallery-5",
+        "alt": "Riverfront tented suite at Victoria Falls River Lodge",
+        "caption": "Riverfront tented suite"
+      },
+      {
+        "media": "victoria-falls-river-lodge-gallery-6",
+        "alt": "Luxury Tented Suite vanity at Victoria Falls River Lodge",
+        "caption": "Luxury Tented Suite vanity"
+      },
+      {
+        "media": "victoria-falls-river-lodge-gallery-7",
+        "alt": "Tented suites at sunset at Victoria Falls River Lodge",
+        "caption": "Tented suites at sunset"
+      },
+      {
+        "media": "victoria-falls-river-lodge",
+        "alt": "Victoria Falls River Lodge · official property photograph",
+        "caption": "Victoria Falls River Lodge"
+      }
     ]
   },
   {
@@ -436,6 +700,38 @@
     "cardFeatures": [
       "Riverfront pool",
       "Town shuttle"
+    ],
+    "gallery": [
+      {
+        "media": "a-zambezi-river-lodge-gallery-1",
+        "alt": "Standard Double Room at a’Zambezi River Lodge",
+        "caption": "Standard Double Room"
+      },
+      {
+        "media": "a-zambezi-river-lodge-gallery-2",
+        "alt": "Swimming pool at a’Zambezi River Lodge",
+        "caption": "Swimming pool"
+      },
+      {
+        "media": "a-zambezi-river-lodge-gallery-3",
+        "alt": "Thatched dining area at a’Zambezi River Lodge",
+        "caption": "Thatched dining area"
+      },
+      {
+        "media": "a-zambezi-river-lodge-gallery-4",
+        "alt": "Standard Twin Room at a’Zambezi River Lodge",
+        "caption": "Standard Twin Room"
+      },
+      {
+        "media": "a-zambezi-river-lodge-gallery-5",
+        "alt": "Lodge lounge at a’Zambezi River Lodge",
+        "caption": "Lodge lounge"
+      },
+      {
+        "media": "a-zambezi-river-lodge",
+        "alt": "a’Zambezi River Lodge · official property photograph",
+        "caption": "a’Zambezi River Lodge"
+      }
     ]
   },
   {
@@ -491,6 +787,38 @@
     "cardFeatures": [
       "Adults only",
       "Spa & infinity pool"
+    ],
+    "gallery": [
+      {
+        "media": "shongwe-oasis-gallery-1",
+        "alt": "Triple room bedroom at Shongwe Oasis",
+        "caption": "Triple room bedroom"
+      },
+      {
+        "media": "shongwe-oasis-gallery-2",
+        "alt": "Swimming pool at Shongwe Oasis",
+        "caption": "Swimming pool"
+      },
+      {
+        "media": "shongwe-oasis-gallery-3",
+        "alt": "Courtyard dining at Shongwe Oasis",
+        "caption": "Courtyard dining"
+      },
+      {
+        "media": "shongwe-oasis-gallery-4",
+        "alt": "Double room bathroom at Shongwe Oasis",
+        "caption": "Double room bathroom"
+      },
+      {
+        "media": "shongwe-oasis-gallery-5",
+        "alt": "Honeymoon room outdoor shower at Shongwe Oasis",
+        "caption": "Honeymoon room outdoor shower"
+      },
+      {
+        "media": "shongwe-oasis",
+        "alt": "Shongwe Oasis · official property photograph",
+        "caption": "Shongwe Oasis"
+      }
     ]
   },
   {
@@ -545,6 +873,38 @@
     "cardFeatures": [
       "Dining on site",
       "Activity packages"
+    ],
+    "gallery": [
+      {
+        "media": "waterfalls-lodge-gallery-1",
+        "alt": "Double guest room at Waterfalls Lodge",
+        "caption": "Double guest room"
+      },
+      {
+        "media": "waterfalls-lodge-gallery-2",
+        "alt": "Gardens and pools from above at Waterfalls Lodge",
+        "caption": "Gardens and pools from above"
+      },
+      {
+        "media": "waterfalls-lodge-gallery-3",
+        "alt": "Lodge veranda at Waterfalls Lodge",
+        "caption": "Lodge veranda"
+      },
+      {
+        "media": "waterfalls-lodge-gallery-4",
+        "alt": "Twin guest room at Waterfalls Lodge",
+        "caption": "Twin guest room"
+      },
+      {
+        "media": "waterfalls-lodge-gallery-5",
+        "alt": "Garden seating at Waterfalls Lodge",
+        "caption": "Garden seating"
+      },
+      {
+        "media": "waterfalls-lodge",
+        "alt": "Waterfalls Lodge · official property photograph",
+        "caption": "Waterfalls Lodge"
+      }
     ]
   },
   {
@@ -597,6 +957,38 @@
     "cardFeatures": [
       "King or twin rooms",
       "Pool & gardens"
+    ],
+    "gallery": [
+      {
+        "media": "kasambabezi-lodge-gallery-1",
+        "alt": "Guest bedroom at Kasambabezi Lodge",
+        "caption": "Guest bedroom"
+      },
+      {
+        "media": "kasambabezi-lodge-gallery-2",
+        "alt": "Swimming pool at Kasambabezi Lodge",
+        "caption": "Swimming pool"
+      },
+      {
+        "media": "kasambabezi-lodge-gallery-3",
+        "alt": "Dining room at Kasambabezi Lodge",
+        "caption": "Dining room"
+      },
+      {
+        "media": "kasambabezi-lodge-gallery-4",
+        "alt": "En-suite bathroom at Kasambabezi Lodge",
+        "caption": "En-suite bathroom"
+      },
+      {
+        "media": "kasambabezi-lodge-gallery-5",
+        "alt": "Guest room terrace at Kasambabezi Lodge",
+        "caption": "Guest room terrace"
+      },
+      {
+        "media": "kasambabezi-lodge",
+        "alt": "Garden and outdoor seating at Kasambabezi Lodge",
+        "caption": "Kasambabezi Lodge"
+      }
     ]
   },
   {
@@ -649,6 +1041,38 @@
     "cardFeatures": [
       "Breakfast",
       "Garden pool"
+    ],
+    "gallery": [
+      {
+        "media": "bhejane-lodge-gallery-1",
+        "alt": "Twin guest room at Bhejane Lodge",
+        "caption": "Twin guest room"
+      },
+      {
+        "media": "bhejane-lodge-gallery-2",
+        "alt": "Swimming pool at Bhejane Lodge",
+        "caption": "Swimming pool"
+      },
+      {
+        "media": "bhejane-lodge-gallery-3",
+        "alt": "En-suite bathroom at Bhejane Lodge",
+        "caption": "En-suite bathroom"
+      },
+      {
+        "media": "bhejane-lodge-gallery-4",
+        "alt": "Garden paths at Bhejane Lodge",
+        "caption": "Garden paths"
+      },
+      {
+        "media": "bhejane-lodge-gallery-5",
+        "alt": "Double guest room at Bhejane Lodge",
+        "caption": "Double guest room"
+      },
+      {
+        "media": "bhejane-lodge",
+        "alt": "Bhejane Lodge · official property photograph",
+        "caption": "Bhejane Lodge"
+      }
     ]
   },
   {
@@ -701,6 +1125,38 @@
     "cardFeatures": [
       "Private patios",
       "Pool & garden views"
+    ],
+    "gallery": [
+      {
+        "media": "batonka-guest-lodge-gallery-1",
+        "alt": "Guest bedroom at Batonka Guest Lodge",
+        "caption": "Guest bedroom"
+      },
+      {
+        "media": "batonka-guest-lodge-gallery-2",
+        "alt": "Garden swimming pool at Batonka Guest Lodge",
+        "caption": "Garden swimming pool"
+      },
+      {
+        "media": "batonka-guest-lodge-gallery-3",
+        "alt": "Breakfast on the terrace at Batonka Guest Lodge",
+        "caption": "Breakfast on the terrace"
+      },
+      {
+        "media": "batonka-guest-lodge-gallery-4",
+        "alt": "En-suite bathroom at Batonka Guest Lodge",
+        "caption": "En-suite bathroom"
+      },
+      {
+        "media": "batonka-guest-lodge-gallery-5",
+        "alt": "Lodge bar at Batonka Guest Lodge",
+        "caption": "Lodge bar"
+      },
+      {
+        "media": "batonka-guest-lodge",
+        "alt": "Batonka Guest Lodge · official property photograph",
+        "caption": "Batonka Guest Lodge"
+      }
     ]
   },
   {
@@ -761,7 +1217,39 @@
     "group": "town-gardens",
     "tags": [],
     "media": "ilala-lodge",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "ilala-lodge-gallery-1",
+        "alt": "Classic Double Room at Ilala Lodge Hotel",
+        "caption": "Classic Double Room"
+      },
+      {
+        "media": "ilala-lodge-gallery-2",
+        "alt": "Swimming pool at Ilala Lodge Hotel",
+        "caption": "Swimming pool"
+      },
+      {
+        "media": "ilala-lodge-gallery-3",
+        "alt": "Classic Suite balcony at Ilala Lodge Hotel",
+        "caption": "Classic Suite balcony"
+      },
+      {
+        "media": "ilala-lodge-gallery-4",
+        "alt": "Classic Twin Room bathroom at Ilala Lodge Hotel",
+        "caption": "Classic Twin Room bathroom"
+      },
+      {
+        "media": "ilala-lodge-gallery-5",
+        "alt": "Deluxe Double Room at Ilala Lodge Hotel",
+        "caption": "Deluxe Double Room"
+      },
+      {
+        "media": "ilala-lodge",
+        "alt": "The garden-facing terraces and lawn at Ilala Lodge Hotel",
+        "caption": "Ilala Lodge Hotel"
+      }
+    ]
   },
   {
     "slug": "shongwe-lookout",
@@ -813,7 +1301,39 @@
     "group": "town-gardens",
     "tags": [],
     "media": "shongwe-lookout",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "shongwe-lookout-gallery-1",
+        "alt": "Guest bedroom at Shongwe Lookout",
+        "caption": "Guest bedroom"
+      },
+      {
+        "media": "shongwe-lookout-gallery-2",
+        "alt": "Lookout tower at Shongwe Lookout",
+        "caption": "Lookout tower"
+      },
+      {
+        "media": "shongwe-lookout-gallery-3",
+        "alt": "En-suite bathroom at Shongwe Lookout",
+        "caption": "En-suite bathroom"
+      },
+      {
+        "media": "shongwe-lookout-gallery-4",
+        "alt": "Guest room terrace at Shongwe Lookout",
+        "caption": "Guest room terrace"
+      },
+      {
+        "media": "shongwe-lookout-gallery-5",
+        "alt": "Bedroom opening onto the terrace at Shongwe Lookout",
+        "caption": "Bedroom opening onto the terrace"
+      },
+      {
+        "media": "shongwe-lookout",
+        "alt": "A guest bedroom with mosquito netting and carved headboard at Shongwe Lookout",
+        "caption": "Shongwe Lookout"
+      }
+    ]
   },
   {
     "slug": "mbano-manor-hotel",
@@ -869,7 +1389,39 @@
     "group": "town-gardens",
     "tags": [],
     "media": "mbano-manor-hotel",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "mbano-manor-hotel-gallery-1",
+        "alt": "Suite bedroom and sitting area at Mbano Manor Hotel",
+        "caption": "Suite bedroom and sitting area"
+      },
+      {
+        "media": "mbano-manor-hotel-gallery-2",
+        "alt": "Covered terrace at Mbano Manor Hotel",
+        "caption": "Covered terrace"
+      },
+      {
+        "media": "mbano-manor-hotel-gallery-3",
+        "alt": "Communal lounge at Mbano Manor Hotel",
+        "caption": "Communal lounge"
+      },
+      {
+        "media": "mbano-manor-hotel-gallery-4",
+        "alt": "Suite bathroom at Mbano Manor Hotel",
+        "caption": "Suite bathroom"
+      },
+      {
+        "media": "mbano-manor-hotel-gallery-5",
+        "alt": "Suite courtyard at Mbano Manor Hotel",
+        "caption": "Suite courtyard"
+      },
+      {
+        "media": "mbano-manor-hotel",
+        "alt": "The lounge and bedroom of a luxury suite at Mbano Manor Hotel",
+        "caption": "Mbano Manor Hotel"
+      }
+    ]
   },
   {
     "slug": "elephant-hills-resort",
@@ -921,7 +1473,49 @@
     "group": "town-gardens",
     "tags": [],
     "media": "elephant-hills-resort",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "elephant-hills-resort-gallery-1",
+        "alt": "Standard Room at Elephant Hills Resort",
+        "caption": "Standard Room"
+      },
+      {
+        "media": "elephant-hills-resort-gallery-2",
+        "alt": "Swimming pool and terrace at Elephant Hills Resort",
+        "caption": "Swimming pool and terrace"
+      },
+      {
+        "media": "elephant-hills-resort-gallery-3",
+        "alt": "Hotel reception at Elephant Hills Resort",
+        "caption": "Hotel reception"
+      },
+      {
+        "media": "elephant-hills-resort-gallery-4",
+        "alt": "Executive Suite lounge at Elephant Hills Resort",
+        "caption": "Executive Suite lounge"
+      },
+      {
+        "media": "elephant-hills-resort-gallery-5",
+        "alt": "Golf course at Elephant Hills Resort",
+        "caption": "Golf course"
+      },
+      {
+        "media": "elephant-hills-resort-gallery-6",
+        "alt": "Hotel gardens at Elephant Hills Resort",
+        "caption": "Hotel gardens"
+      },
+      {
+        "media": "elephant-hills-resort-gallery-7",
+        "alt": "Conference facilities at Elephant Hills Resort",
+        "caption": "Conference facilities"
+      },
+      {
+        "media": "elephant-hills-resort",
+        "alt": "Guests seated beside the swimming pool at Elephant Hills Resort",
+        "caption": "Elephant Hills Resort"
+      }
+    ]
   },
   {
     "slug": "shearwater-explorers-village",
@@ -979,7 +1573,39 @@
       "camping"
     ],
     "media": "shearwater-explorers-village",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "shearwater-explorers-village-gallery-1",
+        "alt": "Standard Double Room at Shearwater Explorers Village",
+        "caption": "Standard Double Room"
+      },
+      {
+        "media": "shearwater-explorers-village-gallery-2",
+        "alt": "Swimming pool at Shearwater Explorers Village",
+        "caption": "Swimming pool"
+      },
+      {
+        "media": "shearwater-explorers-village-gallery-3",
+        "alt": "Deluxe Twin Room at Shearwater Explorers Village",
+        "caption": "Deluxe Twin Room"
+      },
+      {
+        "media": "shearwater-explorers-village-gallery-4",
+        "alt": "En-suite bathroom at Shearwater Explorers Village",
+        "caption": "En-suite bathroom"
+      },
+      {
+        "media": "shearwater-explorers-village-gallery-5",
+        "alt": "Campsite from above at Shearwater Explorers Village",
+        "caption": "Campsite from above"
+      },
+      {
+        "media": "shearwater-explorers-village",
+        "alt": "The swimming pool, lawn and thatched buildings at Shearwater Explorers Village",
+        "caption": "Shearwater Explorers Village"
+      }
+    ]
   },
   {
     "slug": "pamarah-lodge",
@@ -1033,7 +1659,39 @@
       "family-rooms"
     ],
     "media": "pamarah-lodge",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "pamarah-lodge-gallery-1",
+        "alt": "Double guest room at Pamarah Lodge",
+        "caption": "Double guest room"
+      },
+      {
+        "media": "pamarah-lodge-gallery-2",
+        "alt": "Swimming pool at Pamarah Lodge",
+        "caption": "Swimming pool"
+      },
+      {
+        "media": "pamarah-lodge-gallery-3",
+        "alt": "Open-air dining area at Pamarah Lodge",
+        "caption": "Open-air dining area"
+      },
+      {
+        "media": "pamarah-lodge-gallery-4",
+        "alt": "Guest room vanity at Pamarah Lodge",
+        "caption": "Guest room vanity"
+      },
+      {
+        "media": "pamarah-lodge-gallery-5",
+        "alt": "Garden paths at Pamarah Lodge",
+        "caption": "Garden paths"
+      },
+      {
+        "media": "pamarah-lodge",
+        "alt": "The garden swimming pool and shaded seating at Pamarah Lodge",
+        "caption": "Pamarah Lodge"
+      }
+    ]
   },
   {
     "slug": "n1-hotel",
@@ -1088,7 +1746,39 @@
       "camping"
     ],
     "media": "n1-hotel",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "n1-hotel-gallery-1",
+        "alt": "Standard Twin Room at N1 Hotel & Campsite Victoria Falls",
+        "caption": "Standard Twin Room"
+      },
+      {
+        "media": "n1-hotel-gallery-2",
+        "alt": "Campsite at N1 Hotel & Campsite Victoria Falls",
+        "caption": "Campsite"
+      },
+      {
+        "media": "n1-hotel-gallery-3",
+        "alt": "Deluxe Room at N1 Hotel & Campsite Victoria Falls",
+        "caption": "Deluxe Room"
+      },
+      {
+        "media": "n1-hotel-gallery-4",
+        "alt": "Family Room at N1 Hotel & Campsite Victoria Falls",
+        "caption": "Family Room"
+      },
+      {
+        "media": "n1-hotel-gallery-5",
+        "alt": "Dormitory accommodation at N1 Hotel & Campsite Victoria Falls",
+        "caption": "Dormitory accommodation"
+      },
+      {
+        "media": "n1-hotel",
+        "alt": "A private double bedroom at N1 Hotel Victoria Falls",
+        "caption": "N1 Hotel & Campsite Victoria Falls"
+      }
+    ]
   },
   {
     "slug": "lokuthula-lodges",
@@ -1147,7 +1837,39 @@
       "self-catering"
     ],
     "media": "lokuthula-lodges",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "lokuthula-lodges-gallery-1",
+        "alt": "Double bedroom at Lokuthula Lodges",
+        "caption": "Double bedroom"
+      },
+      {
+        "media": "lokuthula-lodges-gallery-2",
+        "alt": "Lodge living room at Lokuthula Lodges",
+        "caption": "Lodge living room"
+      },
+      {
+        "media": "lokuthula-lodges-gallery-3",
+        "alt": "Outdoor barbecue area at Lokuthula Lodges",
+        "caption": "Outdoor barbecue area"
+      },
+      {
+        "media": "lokuthula-lodges-gallery-4",
+        "alt": "Bathroom at Lokuthula Lodges",
+        "caption": "Bathroom"
+      },
+      {
+        "media": "lokuthula-lodges-gallery-5",
+        "alt": "Upstairs twin bedroom at Lokuthula Lodges",
+        "caption": "Upstairs twin bedroom"
+      },
+      {
+        "media": "lokuthula-lodges",
+        "alt": "A thatched lodge terrace with dining table and bush views at Lokuthula Lodges",
+        "caption": "Lokuthula Lodges"
+      }
+    ]
   },
   {
     "slug": "nguni-lodge",
@@ -1201,7 +1923,39 @@
       "family-rooms"
     ],
     "media": "nguni-lodge",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "nguni-lodge-gallery-1",
+        "alt": "Deluxe Room at Nguni Lodge",
+        "caption": "Deluxe Room"
+      },
+      {
+        "media": "nguni-lodge-gallery-2",
+        "alt": "Swimming pool at Nguni Lodge",
+        "caption": "Swimming pool"
+      },
+      {
+        "media": "nguni-lodge-gallery-3",
+        "alt": "Family room bunk beds at Nguni Lodge",
+        "caption": "Family room bunk beds"
+      },
+      {
+        "media": "nguni-lodge-gallery-4",
+        "alt": "En-suite bathroom at Nguni Lodge",
+        "caption": "En-suite bathroom"
+      },
+      {
+        "media": "nguni-lodge-gallery-5",
+        "alt": "Lounge seating at Nguni Lodge",
+        "caption": "Lounge seating"
+      },
+      {
+        "media": "nguni-lodge",
+        "alt": "A thatched guest bedroom with mosquito netting at Nguni Lodge",
+        "caption": "Nguni Lodge"
+      }
+    ]
   },
   {
     "slug": "phezulu-guest-lodge",
@@ -1255,7 +2009,39 @@
       "family-rooms"
     ],
     "media": "phezulu-guest-lodge",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "phezulu-guest-lodge-gallery-1",
+        "alt": "Double guest room at PheZulu Guest Lodge",
+        "caption": "Double guest room"
+      },
+      {
+        "media": "phezulu-guest-lodge-gallery-2",
+        "alt": "Swimming pool at PheZulu Guest Lodge",
+        "caption": "Swimming pool"
+      },
+      {
+        "media": "phezulu-guest-lodge-gallery-3",
+        "alt": "Breakfast and dining area at PheZulu Guest Lodge",
+        "caption": "Breakfast and dining area"
+      },
+      {
+        "media": "phezulu-guest-lodge-gallery-4",
+        "alt": "Communal lounge at PheZulu Guest Lodge",
+        "caption": "Communal lounge"
+      },
+      {
+        "media": "phezulu-guest-lodge-gallery-5",
+        "alt": "Room with double and single beds at PheZulu Guest Lodge",
+        "caption": "Room with double and single beds"
+      },
+      {
+        "media": "phezulu-guest-lodge",
+        "alt": "A guest bedroom with twin beds at PheZulu Guest Lodge",
+        "caption": "PheZulu Guest Lodge"
+      }
+    ]
   },
   {
     "slug": "cresta-sprayview",
@@ -1307,7 +2093,39 @@
     "alt": "The contemporary lounge and bar at Cresta Sprayview",
     "tags": [],
     "media": "cresta-sprayview",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "cresta-sprayview-gallery-1",
+        "alt": "Guest bedroom at Cresta Sprayview",
+        "caption": "Guest bedroom"
+      },
+      {
+        "media": "cresta-sprayview-gallery-2",
+        "alt": "Swimming pool and terrace at Cresta Sprayview",
+        "caption": "Swimming pool and terrace"
+      },
+      {
+        "media": "cresta-sprayview-gallery-3",
+        "alt": "Restaurant interior at Cresta Sprayview",
+        "caption": "Restaurant interior"
+      },
+      {
+        "media": "cresta-sprayview-gallery-4",
+        "alt": "Lounge and fireplace at Cresta Sprayview",
+        "caption": "Lounge and fireplace"
+      },
+      {
+        "media": "cresta-sprayview-gallery-5",
+        "alt": "Garden veranda at Cresta Sprayview",
+        "caption": "Garden veranda"
+      },
+      {
+        "media": "cresta-sprayview",
+        "alt": "The contemporary lounge and bar at Cresta Sprayview",
+        "caption": "Cresta Sprayview"
+      }
+    ]
   },
   {
     "slug": "victoria-falls-rainbow-hotel",
@@ -1361,7 +2179,39 @@
       "family-rooms"
     ],
     "media": "victoria-falls-rainbow-hotel",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "victoria-falls-rainbow-hotel-gallery-1",
+        "alt": "Guest bedroom at Victoria Falls Rainbow Hotel",
+        "caption": "Guest bedroom"
+      },
+      {
+        "media": "victoria-falls-rainbow-hotel-gallery-5",
+        "alt": "Dining deck with views towards the Falls at Victoria Falls Rainbow Hotel",
+        "caption": "Dining deck with views towards the Falls"
+      },
+      {
+        "media": "victoria-falls-rainbow-hotel-gallery-3",
+        "alt": "Simujinga Restaurant at Victoria Falls Rainbow Hotel",
+        "caption": "Simujinga Restaurant"
+      },
+      {
+        "media": "victoria-falls-rainbow-hotel-gallery-4",
+        "alt": "En-suite bathroom at Victoria Falls Rainbow Hotel",
+        "caption": "En-suite bathroom"
+      },
+      {
+        "media": "victoria-falls-rainbow-hotel-gallery-2",
+        "alt": "Twin guest room at Victoria Falls Rainbow Hotel",
+        "caption": "Twin guest room"
+      },
+      {
+        "media": "victoria-falls-rainbow-hotel",
+        "alt": "The pool and illuminated buildings at Victoria Falls Rainbow Hotel",
+        "caption": "Victoria Falls Rainbow Hotel"
+      }
+    ]
   },
   {
     "slug": "miombo-mews",
@@ -1416,7 +2266,39 @@
       "self-catering"
     ],
     "media": "miombo-mews",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "miombo-mews-gallery-1",
+        "alt": "Master bedroom at Miombo Mews Holiday Villas",
+        "caption": "Master bedroom"
+      },
+      {
+        "media": "miombo-mews-gallery-2",
+        "alt": "Living and dining room at Miombo Mews Holiday Villas",
+        "caption": "Living and dining room"
+      },
+      {
+        "media": "miombo-mews-gallery-3",
+        "alt": "Self-catering kitchen at Miombo Mews Holiday Villas",
+        "caption": "Self-catering kitchen"
+      },
+      {
+        "media": "miombo-mews-gallery-4",
+        "alt": "Master en-suite bathroom at Miombo Mews Holiday Villas",
+        "caption": "Master en-suite bathroom"
+      },
+      {
+        "media": "miombo-mews-gallery-5",
+        "alt": "Twin bedroom at Miombo Mews Holiday Villas",
+        "caption": "Twin bedroom"
+      },
+      {
+        "media": "miombo-mews",
+        "alt": "The exterior of the holiday villas at Miombo Mews",
+        "caption": "Miombo Mews Holiday Villas"
+      }
+    ]
   },
   {
     "slug": "tsowa-safari-island",
@@ -1470,7 +2352,39 @@
       "safari-activities"
     ],
     "media": "tsowa-safari-island",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "tsowa-safari-island-gallery-1",
+        "alt": "River View Tent bedroom at Tsowa Safari Island",
+        "caption": "River View Tent bedroom"
+      },
+      {
+        "media": "tsowa-safari-island-gallery-2",
+        "alt": "Swimming pool at Tsowa Safari Island",
+        "caption": "Swimming pool"
+      },
+      {
+        "media": "tsowa-safari-island-gallery-3",
+        "alt": "Dining area at Tsowa Safari Island",
+        "caption": "Dining area"
+      },
+      {
+        "media": "tsowa-safari-island-gallery-4",
+        "alt": "River View Tent bathroom at Tsowa Safari Island",
+        "caption": "River View Tent bathroom"
+      },
+      {
+        "media": "tsowa-safari-island-gallery-5",
+        "alt": "River Deck Tent terrace at Tsowa Safari Island",
+        "caption": "River Deck Tent terrace"
+      },
+      {
+        "media": "tsowa-safari-island",
+        "alt": "The riverside deck and lantern-lit seating at Tsowa Safari Island",
+        "caption": "Tsowa Safari Island"
+      }
+    ]
   },
   {
     "slug": "stanley-and-livingstone",
@@ -1527,7 +2441,49 @@
       "safari-activities"
     ],
     "media": "stanley-and-livingstone",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "stanley-and-livingstone-gallery-1",
+        "alt": "Garden View Suite bedroom at Anantara Stanley & Livingstone Victoria Falls Hotel",
+        "caption": "Garden View Suite bedroom"
+      },
+      {
+        "media": "stanley-and-livingstone-gallery-2",
+        "alt": "Hotel swimming pool at Anantara Stanley & Livingstone Victoria Falls Hotel",
+        "caption": "Hotel swimming pool"
+      },
+      {
+        "media": "stanley-and-livingstone-gallery-3",
+        "alt": "1871 Restaurant and gardens at Anantara Stanley & Livingstone Victoria Falls Hotel",
+        "caption": "1871 Restaurant and gardens"
+      },
+      {
+        "media": "stanley-and-livingstone-gallery-4",
+        "alt": "Garden View Suite bathroom at Anantara Stanley & Livingstone Victoria Falls Hotel",
+        "caption": "Garden View Suite bathroom"
+      },
+      {
+        "media": "stanley-and-livingstone-gallery-5",
+        "alt": "Garden View Suite terrace at Anantara Stanley & Livingstone Victoria Falls Hotel",
+        "caption": "Garden View Suite terrace"
+      },
+      {
+        "media": "stanley-and-livingstone-gallery-6",
+        "alt": "1871 Bar & Lounge at Anantara Stanley & Livingstone Victoria Falls Hotel",
+        "caption": "1871 Bar & Lounge"
+      },
+      {
+        "media": "stanley-and-livingstone-gallery-7",
+        "alt": "Anantara Pool Suite private pool at Anantara Stanley & Livingstone Victoria Falls Hotel",
+        "caption": "Anantara Pool Suite private pool"
+      },
+      {
+        "media": "stanley-and-livingstone",
+        "alt": "The lodge buildings and surrounding woodland at Anantara Stanley and Livingstone",
+        "caption": "Anantara Stanley & Livingstone Victoria Falls Hotel"
+      }
+    ]
   },
   {
     "slug": "mpala-jena",
@@ -1582,7 +2538,49 @@
       "safari-activities"
     ],
     "media": "mpala-jena",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "mpala-jena-gallery-1",
+        "alt": "Tented suite bedroom at Mpala Jena",
+        "caption": "Tented suite bedroom"
+      },
+      {
+        "media": "mpala-jena-gallery-2",
+        "alt": "Suite deck and sitting area at Mpala Jena",
+        "caption": "Suite deck and sitting area"
+      },
+      {
+        "media": "mpala-jena-gallery-3",
+        "alt": "Camp lounge at Mpala Jena",
+        "caption": "Camp lounge"
+      },
+      {
+        "media": "mpala-jena-gallery-4",
+        "alt": "Suite bathroom at Mpala Jena",
+        "caption": "Suite bathroom"
+      },
+      {
+        "media": "mpala-jena-gallery-5",
+        "alt": "Pavilion bar at Mpala Jena",
+        "caption": "Pavilion bar"
+      },
+      {
+        "media": "mpala-jena-gallery-6",
+        "alt": "Outdoor dining at Mpala Jena",
+        "caption": "Outdoor dining"
+      },
+      {
+        "media": "mpala-jena-gallery-7",
+        "alt": "Suite entrance and sitting area at Mpala Jena",
+        "caption": "Suite entrance and sitting area"
+      },
+      {
+        "media": "mpala-jena",
+        "alt": "The thatched shared areas and pool deck at Mpala Jena",
+        "caption": "Mpala Jena"
+      }
+    ]
   },
   {
     "slug": "the-elephant-camp",
@@ -1637,7 +2635,49 @@
       "safari-activities"
     ],
     "media": "the-elephant-camp",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "the-elephant-camp-gallery-1",
+        "alt": "Suite bedroom at The Elephant Camp",
+        "caption": "Suite bedroom"
+      },
+      {
+        "media": "the-elephant-camp-gallery-2",
+        "alt": "Pool and evening terrace at The Elephant Camp",
+        "caption": "Pool and evening terrace"
+      },
+      {
+        "media": "the-elephant-camp-gallery-3",
+        "alt": "Camp lounge at The Elephant Camp",
+        "caption": "Camp lounge"
+      },
+      {
+        "media": "the-elephant-camp-gallery-4",
+        "alt": "Suite bathroom at The Elephant Camp",
+        "caption": "Suite bathroom"
+      },
+      {
+        "media": "the-elephant-camp-gallery-5",
+        "alt": "Family Suite twin beds at The Elephant Camp",
+        "caption": "Family Suite twin beds"
+      },
+      {
+        "media": "the-elephant-camp-gallery-6",
+        "alt": "Star Bed Suite outdoor bed at The Elephant Camp",
+        "caption": "Star Bed Suite outdoor bed"
+      },
+      {
+        "media": "the-elephant-camp-gallery-7",
+        "alt": "Private deck at The Elephant Camp",
+        "caption": "Private deck"
+      },
+      {
+        "media": "the-elephant-camp",
+        "alt": "A private deck with views towards the Falls spray at The Elephant Camp",
+        "caption": "The Elephant Camp"
+      }
+    ]
   },
   {
     "slug": "the-wallow-lodge",
@@ -1691,7 +2731,39 @@
       "safari-activities"
     ],
     "media": "the-wallow-lodge",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "the-wallow-lodge-gallery-1",
+        "alt": "Tented suite bedroom at The Wallow Lodge",
+        "caption": "Tented suite bedroom"
+      },
+      {
+        "media": "the-wallow-lodge-gallery-2",
+        "alt": "Lodge and river setting from above at The Wallow Lodge",
+        "caption": "Lodge and river setting from above"
+      },
+      {
+        "media": "the-wallow-lodge-gallery-3",
+        "alt": "Private deck at The Wallow Lodge",
+        "caption": "Private deck"
+      },
+      {
+        "media": "the-wallow-lodge-gallery-4",
+        "alt": "Suite bathroom at The Wallow Lodge",
+        "caption": "Suite bathroom"
+      },
+      {
+        "media": "the-wallow-lodge-gallery-5",
+        "alt": "Suite sitting area at The Wallow Lodge",
+        "caption": "Suite sitting area"
+      },
+      {
+        "media": "the-wallow-lodge",
+        "alt": "The pool deck and river outlook at The Wallow Lodge",
+        "caption": "The Wallow Lodge"
+      }
+    ]
   },
   {
     "slug": "bayete-guest-lodge",
@@ -1745,7 +2817,39 @@
       "family-rooms"
     ],
     "media": "bayete-guest-lodge",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "bayete-guest-lodge-gallery-1",
+        "alt": "Guest bedroom at Bayete Guest Lodge",
+        "caption": "Guest bedroom"
+      },
+      {
+        "media": "bayete-guest-lodge-gallery-2",
+        "alt": "Swimming pool at night at Bayete Guest Lodge",
+        "caption": "Swimming pool at night"
+      },
+      {
+        "media": "bayete-guest-lodge-gallery-3",
+        "alt": "Thatched dining room at Bayete Guest Lodge",
+        "caption": "Thatched dining room"
+      },
+      {
+        "media": "bayete-guest-lodge-gallery-4",
+        "alt": "En-suite bathroom at Bayete Guest Lodge",
+        "caption": "En-suite bathroom"
+      },
+      {
+        "media": "bayete-guest-lodge-gallery-5",
+        "alt": "Lodge bar at Bayete Guest Lodge",
+        "caption": "Lodge bar"
+      },
+      {
+        "media": "bayete-guest-lodge",
+        "alt": "A guest bedroom with mosquito netting and garden light at Bayete Guest Lodge",
+        "caption": "Bayete Guest Lodge"
+      }
+    ]
   },
   {
     "slug": "victoria-falls-safari-club",
@@ -1797,7 +2901,39 @@
     "alt": "The bush-facing dining and viewing deck at Victoria Falls Safari Club",
     "tags": [],
     "media": "victoria-falls-safari-club",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "victoria-falls-safari-club-gallery-1",
+        "alt": "Club bedroom at Victoria Falls Safari Club",
+        "caption": "Club bedroom"
+      },
+      {
+        "media": "victoria-falls-safari-club-gallery-2",
+        "alt": "Swimming pool at Victoria Falls Safari Club",
+        "caption": "Swimming pool"
+      },
+      {
+        "media": "victoria-falls-safari-club-gallery-3",
+        "alt": "Communal lounge at Victoria Falls Safari Club",
+        "caption": "Communal lounge"
+      },
+      {
+        "media": "victoria-falls-safari-club-gallery-4",
+        "alt": "En-suite bathroom at Victoria Falls Safari Club",
+        "caption": "En-suite bathroom"
+      },
+      {
+        "media": "victoria-falls-safari-club-gallery-5",
+        "alt": "Private balcony at Victoria Falls Safari Club",
+        "caption": "Private balcony"
+      },
+      {
+        "media": "victoria-falls-safari-club",
+        "alt": "The bush-facing dining and viewing deck at Victoria Falls Safari Club",
+        "caption": "Victoria Falls Safari Club"
+      }
+    ]
   },
   {
     "slug": "victoria-falls-safari-suites",
@@ -1851,6 +2987,38 @@
       "family-rooms"
     ],
     "media": "victoria-falls-safari-suites",
-    "reviewed": "8 November 2026"
+    "reviewed": "8 November 2026",
+    "gallery": [
+      {
+        "media": "victoria-falls-safari-suites-gallery-1",
+        "alt": "Bedroom opening onto the balcony at Victoria Falls Safari Suites",
+        "caption": "Bedroom opening onto the balcony"
+      },
+      {
+        "media": "victoria-falls-safari-suites-gallery-2",
+        "alt": "Living room and kitchenette at Victoria Falls Safari Suites",
+        "caption": "Living room and kitchenette"
+      },
+      {
+        "media": "victoria-falls-safari-suites-gallery-3",
+        "alt": "Outdoor terrace at Victoria Falls Safari Suites",
+        "caption": "Outdoor terrace"
+      },
+      {
+        "media": "victoria-falls-safari-suites-gallery-4",
+        "alt": "En-suite bathroom at Victoria Falls Safari Suites",
+        "caption": "En-suite bathroom"
+      },
+      {
+        "media": "victoria-falls-safari-suites-gallery-5",
+        "alt": "Twin bedroom at Victoria Falls Safari Suites",
+        "caption": "Twin bedroom"
+      },
+      {
+        "media": "victoria-falls-safari-suites",
+        "alt": "The bedroom and balcony of a Victoria Falls Safari Suite",
+        "caption": "Victoria Falls Safari Suites"
+      }
+    ]
   }
 ]
