@@ -6,6 +6,10 @@ from pathlib import Path
 
 
 class PreviewHandler(SimpleHTTPRequestHandler):
+    def end_headers(self):
+        self.send_header('Cache-Control', 'no-store')
+        super().end_headers()
+
     def send_error(self, code, message=None, explain=None):
         not_found = Path(self.directory) / '404.html'
         if code == 404 and not_found.is_file():
@@ -13,7 +17,6 @@ class PreviewHandler(SimpleHTTPRequestHandler):
             self.send_response(404)
             self.send_header('Content-Type', 'text/html; charset=utf-8')
             self.send_header('Content-Length', str(len(content)))
-            self.send_header('Cache-Control', 'no-store')
             self.end_headers()
             if self.command != 'HEAD':
                 self.wfile.write(content)

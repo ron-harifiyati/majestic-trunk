@@ -54,7 +54,9 @@
       "Gorge and bridge outlooks",
       "Breakfast through to dinner",
       "Vegetarian, vegan and gluten-free options are listed"
-    ]
+    ],
+    "supportingMedia": "lookout-cafe-support",
+    "supportingAlt": "Tables beneath the timber roof inside The Lookout Café at dusk"
   },
   {
     "slug": "baines-restaurant",
@@ -109,7 +111,9 @@
       "Upper Zambezi riverbank setting",
       "Deck and outdoor dining spaces",
       "Reservations for preferred meal times"
-    ]
+    ],
+    "supportingMedia": "baines-restaurant-support",
+    "supportingAlt": "The green-tiled bar and timber-roofed interior at Baines Restaurant"
   },
   {
     "slug": "stanleys-terrace",
@@ -168,7 +172,9 @@
       "Light meals on a heritage hotel terrace",
       "Pre-booking requested for non-resident visitors"
     ],
-    "media": "stanleys-terrace"
+    "media": "stanleys-terrace",
+    "supportingMedia": "stanleys-terrace-support",
+    "supportingAlt": "Guests seated for afternoon tea on Stanley’s Terrace at The Victoria Falls Hotel"
   },
   {
     "slug": "makuwa-kuwa",
@@ -226,7 +232,9 @@
       "Restaurant at Victoria Falls Safari Lodge",
       "Bush and waterhole outlook",
       "A separate booking from estate activities"
-    ]
+    ],
+    "supportingMedia": "makuwa-kuwa-support",
+    "supportingAlt": "Tables and pendant lights beneath the thatched roof at MaKuwa-Kuwa Restaurant"
   },
   {
     "slug": "three-monkeys",
@@ -281,7 +289,9 @@
       "Corner of Livingstone Way and Adam Stander Drive",
       "Lunch through to evening dining",
       "Table reservations for larger parties"
-    ]
+    ],
+    "supportingMedia": "three-monkeys-support",
+    "supportingAlt": "A drink on the table with the covered Three Monkeys dining area behind it."
   },
   {
     "slug": "cassia-restaurant",
@@ -339,7 +349,9 @@
       "Indoor, terrace and poolside settings",
       "Wine list focused on South African vineyards"
     ],
-    "relatedStay": "ilala-lodge"
+    "relatedStay": "ilala-lodge",
+    "supportingMedia": "cassia-restaurant-support",
+    "supportingAlt": "The dining room and bar at The Cassia Restaurant at Ilala Lodge"
   },
   {
     "slug": "goat-mama-africa",
@@ -396,7 +408,9 @@
       "African and Western menu choices",
       "Rafting and kayaking stories in the décor",
       "Published live-jazz evenings"
-    ]
+    ],
+    "supportingMedia": "goat-mama-africa-support",
+    "supportingAlt": "Artwork and seating inside GOAT at Mama Africa."
   },
   {
     "slug": "river-smokehouse",
@@ -453,7 +467,9 @@
       "River Brewing Co beers with Smokehouse food",
       "Grilled dishes and burgers",
       "Live bands and DJ events on selected dates"
-    ]
+    ],
+    "supportingMedia": "river-smokehouse-support",
+    "supportingAlt": "Outdoor tables and lights at The Smokehouse at River Brew Co."
   },
   {
     "slug": "zulu-bistro",
@@ -509,7 +525,9 @@
     "tags": [
       "town",
       "local-food"
-    ]
+    ],
+    "supportingMedia": "zulu-bistro-support",
+    "supportingAlt": "Musicians at Zulu Bistro Bar, with tables and seating behind them."
   },
   {
     "slug": "dusty-road",
@@ -563,7 +581,9 @@
     "media": "dusty-road",
     "tags": [
       "local-food"
-    ]
+    ],
+    "supportingMedia": "dusty-road-support",
+    "supportingAlt": "Colourful furnishings inside Dusty Road restaurant."
   },
   {
     "slug": "victoria-falls-distillery",
@@ -617,7 +637,9 @@
     "tags": [
       "town",
       "craft-drinks"
-    ]
+    ],
+    "supportingMedia": "victoria-falls-distillery-support",
+    "supportingAlt": "The timber bar and bottle displays inside Victoria Falls Distilling Co."
   },
   {
     "slug": "rainforest-cafe",
@@ -670,7 +692,9 @@
     "alt": "Fresh sandwiches displayed at The Rainforest Café",
     "reviewed": "8 November 2026",
     "media": "rainforest-cafe",
-    "tags": []
+    "tags": [],
+    "supportingMedia": "rainforest-cafe-support",
+    "supportingAlt": "A meal served beside the timber seating at Rainforest Café."
   },
   {
     "slug": "bridge-cafe",
@@ -725,7 +749,9 @@
     "media": "bridge-cafe",
     "tags": [
       "views"
-    ]
+    ],
+    "supportingMedia": "bridge-cafe-support",
+    "supportingAlt": "A burger and cold drink served on the timber terrace at The Bridge Café."
   },
   {
     "slug": "marula-cafe",
@@ -780,7 +806,9 @@
     "alt": "Marula Café staff presenting prepared meals",
     "reviewed": "8 November 2026",
     "media": "marula-cafe",
-    "tags": []
+    "tags": [],
+    "supportingMedia": "marula-cafe-support",
+    "supportingAlt": "Cake and coffee served at Marula Café."
   },
   {
     "slug": "victoria-falls-coffee",
@@ -833,7 +861,9 @@
     "media": "victoria-falls-coffee",
     "tags": [
       "town"
-    ]
+    ],
+    "supportingMedia": "victoria-falls-coffee-support",
+    "supportingAlt": "The open-front counter and seating at Victoria Falls Coffee."
   },
   {
     "slug": "shoestrings-bar",
@@ -887,7 +917,9 @@
     "tags": [
       "town",
       "live-music"
-    ]
+    ],
+    "supportingMedia": "shoestrings-bar-support",
+    "supportingAlt": "The colourful covered bar and seating at Shoestrings."
   },
   {
     "slug": "livingstone-room",
@@ -941,7 +973,9 @@
     "tags": [
       "hotel-dining"
     ],
-    "relatedStay": "victoria-falls-hotel"
+    "relatedStay": "victoria-falls-hotel",
+    "supportingMedia": "victoria-falls-hotel-gallery-3",
+    "supportingAlt": "Candlelit tables and a grand piano in The Livingstone Room at The Victoria Falls Hotel"
   },
   {
     "slug": "jungle-junction",
@@ -997,6 +1031,8 @@
       "views",
       "hotel-dining"
     ],
-    "relatedStay": "victoria-falls-hotel"
+    "relatedStay": "victoria-falls-hotel",
+    "supportingMedia": "jungle-junction-support",
+    "supportingAlt": "Tables and evening diners beside the covered veranda at Jungle Junction restaurant"
   }
 ]

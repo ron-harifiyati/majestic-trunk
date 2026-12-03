@@ -95,11 +95,4 @@
   window.addEventListener('popstate',restore);
   restore();
 
-  // Match the filter row's sticky offset to the actual shared header height.
-  var header = document.querySelector('.site-header');
-  if (header && typeof ResizeObserver !== 'undefined') {
-    new ResizeObserver(function () {
-      catalogue.style.setProperty('--catalogue-header-height', Math.ceil(header.getBoundingClientRect().height) + 'px');
-    }).observe(header);
-  }
 })();

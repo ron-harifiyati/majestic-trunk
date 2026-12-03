@@ -3,13 +3,18 @@
   <div class="wrap">
     <dl class="facts experience-detail-facts"><div><dt>Duration</dt><dd>{{duration}}</dd></div><div><dt>Location</dt><dd>{{location}}</dd></div><div><dt>Activity level</dt><dd>{{difficulty}}</dd></div></dl>
     <div class="experience-mobile-action"><a class="btn" href="{{enquiryUrl}}">{{enquiryLabel}}</a><a class="text-link" href="#experience-details">Read the details</a></div>
-    <div class="detail-body experience-detail-body" id="experience-details"><div class="experience-detail-copy">
-      <nav class="experience-section-nav" aria-label="Experience information"><a href="#overview">Overview</a><a href="#expect">What to expect</a></nav>
+    <div class="detail-overview" id="experience-details">
+      <figure class="detail-overview-photo">{{supportingMedia}}</figure>
+      <div class="detail-overview-copy">
       <section class="experience-copy-section prose" id="overview"><h2>The experience</h2><p class="experience-fit">{{bestFor}}</p>{{bodyHtml}}</section>
-      <section class="experience-copy-section" id="expect"><h2>What to expect</h2><ul class="experience-detail-highlights">{{highlightsHtml}}</ul></section>
+      <div class="detail-overview-disclosures">
+      <details open id="expect"><summary>What to expect<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><ul class="experience-detail-highlights">{{highlightsHtml}}</ul></details>
       <details class="source-note"><summary>Activity information &amp; sources</summary><p>Reviewed {{reviewed}}. These notes describe the destination and published operator programmes. Confirm the exact operator, inclusions and conditions for your booking.</p><ul>{{sourcesHtml}}</ul></details>
+      </div>
       {{contextualLinks}}
-    </div><aside class="booking-aside experience-enquiry-panel" aria-label="Plan this experience">{{activityActions}}</aside></div>
+      </div>
+    </div>
   </div>
+  <div class="detail-overview-enquiry"><div class="wrap"><aside class="booking-aside experience-enquiry-panel" aria-label="Plan this experience">{{activityActions}}</aside></div></div>
 </article>
-<section class="section alt experience-related-section"><div class="wrap"><div class="section-heading"><div><span class="label">Continue exploring</span><h2>Other ideas for your visit.</h2></div></div><div class="grid grid-2">{{relatedCards}}</div></div></section>
+<section class="section alt experience-related-section stay-related-section"><div class="wrap"><div class="section-heading"><div><span class="label">Continue exploring</span><h2>Other ideas for your visit.</h2></div><a class="text-link" href="/experiences/">View all experiences</a></div><div class="grid grid-2 stay-related-grid detail-related-grid">{{relatedCards}}</div></div></section>

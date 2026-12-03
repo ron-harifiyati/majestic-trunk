@@ -1,0 +1,50 @@
+/* Branch experiment: established editorial styling over the current site.
+   Palette, content, layout, spacing and component behaviour stay unchanged. */
+:root{
+  --font-display:'Libre Caslon Text',Georgia,serif;
+  --radius:2px;
+  --radius-lg:2px;
+  --radius-pill:2px;
+  --shadow:none;
+  --shadow-soft:none;
+}
+
+/* The text cut provides sturdier strokes and a genuine bold heading weight. */
+h1,h2,h3,h4{font-weight:700!important}
+.not-found-copy .not-found-code{font-weight:700}
+
+/* Radius-only overrides cover the hardcoded responsive corner treatments.
+   Genuine circles (viewer controls, menu toggle, dots and sun) are retained. */
+img:not(.brand-logo),
+.card,.card figure,.introduction-visual,.experience-carousel-slide,
+.stay-gallery-grid,.stay-gallery-photo,.trip-option,.trip-option-photo,
+.booking-aside,.contact-aside,.related-links,.stay-comparison,
+.guide-season-grid article,.guide-official-links,
+.catalogue-filters,.nav-ready.open .nav-panel,
+.trip-summary,.enquiry-step,.enquiry-review,.enquiry-fallback,
+.stay-photo-dialog,.trip-review-dialog,.developer-secret,.privacy-paper,
+.btn,.trip-add,.pill,.trip-summary-count,
+.directory-filters select,.catalogue-filter-fields select,
+.trip-search-row input,.trip-search-row select,
+.enquiry-form input,.enquiry-form textarea,
+.experience-quick-categories button,
+.guide-redesign .guide-nav a[aria-current="location"]{
+  border-radius:2px!important;
+}
+
+/* Flat, bordered surfaces replace the floating-card finish. */
+.site-header,.card,.card:hover,.booking-aside,
+.nav-ready.open .nav-panel,.trip-summary,.trip-mobile-bar,
+.stay-photo-dialog,.developer-secret,.privacy-paper{
+  box-shadow:none!important;
+}
+
+/* Keep carousel focus scaling, disclosure arrows and focus indicators. */
+.card:hover{transform:none}
+.card figure img,.stay-gallery-photo img{transition:none}
+.card:hover figure img,.stay-gallery-photo:hover img{transform:none}
+.developer-secret::backdrop{backdrop-filter:none}
+
+@media(max-width:600px){
+  .stay-photo-dialog,.trip-review-dialog{border-radius:0!important}
+}
