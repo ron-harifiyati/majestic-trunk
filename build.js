@@ -119,6 +119,10 @@ const footer = fill(P('footer.html'), {enquiryEmail:esc(site.enquiryEmail),phone
 const sharedScripts=['nav','trip-core','trip-catalogue','trip'].map(name=>`<script src="/assets/js/${name}.js" defer></script>`).join('\n');
 const layout = ({title, description, content, footerless=false}) => decorateLinks(fill(base, {
  title:esc(title), description:esc(description), content,
+ shareUrl:esc(siteOrigin+basePath+'/'),
+ shareImage:esc(siteOrigin+basePath+'/assets/img/social/home-social.png'),
+ shareImageAlt:esc('Majestic Trunk Expeditions logo on a white background, with Victoria Falls, Zimbabwe beneath it.'),
+ shareImageWidth:'1200', shareImageHeight:'630', shareImageType:'image/png',
  header,
  footer:footerless?'':footer,
  bodyClass:footerless?'recovery-page':content.includes('class="photo-hero ')?'has-photo-hero':'',
@@ -280,10 +284,29 @@ fs.copyFileSync(path.join(SRC,'assets/img/logo.svg'),path.join(DIST,'assets/img/
 for (const id of usedMedia) for (const file of [media[id].file,media[id].small]) {
  const out=path.join(DIST,'assets/img',file);fs.mkdirSync(path.dirname(out),{recursive:true});fs.copyFileSync(path.join(SRC,'assets/img',file),out);
 }
+fs.mkdirSync(path.join(DIST,'assets/img/social'),{recursive:true});
+fs.copyFileSync(path.join(SRC,'assets/img/social/home-social.png'),path.join(DIST,'assets/img/social/home-social.png'));
 const pageFiles=[...routes].filter(f=>f.endsWith('.html'));
 for (const rel of pageFiles) {
  const section=rel.startsWith('experiences/')?'/experiences/':rel.startsWith('stay/')?'/stay/':rel.startsWith('eat-drink/')?'/eat-drink/':`/${rel.replace(/index\.html$/,'')}`;
  const file=path.join(DIST,rel);let html=read(file);
+ const pageDetailForShare=[...experiences.map(e=>({type:'experiences',entry:e})),...lodges.map(e=>({type:'stay',entry:e})),...dining.map(e=>({type:'eat-drink',entry:e}))].find(({type,entry})=>`${type}/${entry.slug}/index.html`===rel)?.entry;
+ const sectionShareMedia={'experiences/index.html':'experiences-banner','stay/index.html':'palm-river-hotel','eat-drink/index.html':'dining-banner','travel-guide/index.html':'travel-guide-hero'}[rel];
+ const shareMediaId=pageDetailForShare?.media||sectionShareMedia;
+ const shareImage=shareMediaId?media[shareMediaId]:null;
+ const shareImagePath=shareImage?`/assets/img/${shareImage.file}`:'/assets/img/social/home-social.png';
+ const shareImageAlt=pageDetailForShare?pageDetailForShare.alt:shareMediaId?({ 'experiences-banner':'Aerial view of Victoria Falls and the upper Zambezi','palm-river-hotel':'The pool and riverside gardens at Palm River Hotel','dining-banner':'The riverside dining deck at Baines Restaurant','travel-guide-hero':'Victoria Falls seen through rainforest foliage'}[shareMediaId]||'Victoria Falls'): 'Majestic Trunk Expeditions logo on a white background, with Victoria Falls, Zimbabwe beneath it.';
+ const shareUrl=siteOrigin+basePath+'/'+rel.replace(/index\.html$/,'');
+ const shareWidth=shareImage?.width||1200,shareHeight=shareImage?.height||630;
+ const shareType=shareImage?({'.webp':'image/webp','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png'}[path.extname(shareImage.file)]||'image/jpeg'):'image/png';
+ html=html.replace(/<meta property="og:url" content="[^"]*">/,`<meta property="og:url" content="${esc(shareUrl)}">`)
+  .replace(/<meta property="og:image" content="[^"]*">/,`<meta property="og:image" content="${esc(siteOrigin+basePath+shareImagePath)}">`)
+  .replace(/<meta property="og:image:alt" content="[^"]*">/,`<meta property="og:image:alt" content="${esc(shareImageAlt)}">`)
+  .replace(/<meta property="og:image:width" content="[^"]*">/,`<meta property="og:image:width" content="${shareWidth}">`)
+  .replace(/<meta property="og:image:height" content="[^"]*">/,`<meta property="og:image:height" content="${shareHeight}">`)
+  .replace(/<meta property="og:image:type" content="[^"]*">/,`<meta property="og:image:type" content="${shareType}">`)
+  .replace(/<meta name="twitter:image" content="[^"]*">/,`<meta name="twitter:image" content="${esc(siteOrigin+basePath+shareImagePath)}">`)
+  .replace(/<meta name="twitter:image:alt" content="[^"]*">/,`<meta name="twitter:image:alt" content="${esc(shareImageAlt)}">`);
  html=html.replace(`<a href="${section}">`,`<a href="${section}" aria-current="${rel!==section.slice(1)+'index.html'?'location':'page'}">`);
  // Keep a subtle Explore label inside each card's single link.
  html=html.replace(/<article class="card[^"]*"[^>]*>[\s\S]*?<\/article>/g,cardHtml=>cardHtml.replace(/<span class="card-link">[\s\S]*?<\/span>/,'<span class="card-link">Explore <svg class="card-explore-arrow" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 2h10v10h-2.5V6.27L3.77 14 2 12.23 9.73 4.5H4Z"/></svg></span>'));
@@ -292,7 +315,7 @@ for (const rel of pageFiles) {
   html=html.replace(/(<aside class="booking-aside[^"]*"[^>]*>)([\s\S]*?)(<\/aside>)/,(all,start,body,end)=>start+body.replace('</a>','</a>'+tripButton(detailEntry))+end);
   html=html.replace(/(<div class="experience-mobile-action">[\s\S]*?<\/a>)/, '$1'+tripButton(detailEntry));
  }
- html=html.replace('</head>',`  <link rel="canonical" href="https://majestictrunk.com/${rel.replace(/index\.html$/,'')}">\n</head>`);
+ html=html.replace('</head>',`  <link rel="canonical" href="${esc(shareUrl)}">\n</head>`);
  ensure(!/\{\{\w+\}\}/.test(html),`Unresolved template in ${rel}`);fs.writeFileSync(file,html);
 }
 // The host serves this document with HTTP 404 for unknown routes. Keep it out
