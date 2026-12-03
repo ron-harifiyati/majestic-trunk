@@ -329,7 +329,7 @@ figcaption a{text-decoration:underline;text-underline-offset:3px}
 .experiences-hero h1{font-size:clamp(2.75rem,5vw,4.25rem);margin:.7rem 0 1rem;max-width:24ch}
 .experiences-hero p{font-size:.95rem;max-width:55ch}
 .experience-catalogue{padding-bottom:clamp(2.5rem,5vw,4rem)}
-.experience-toolbar{position:sticky;top:var(--catalogue-header-height,88px);z-index:30;margin-top:0;background:var(--sand)}
+.experience-toolbar{position:relative;top:auto;z-index:auto;margin-top:0;background:var(--sand)}
 .catalogue-panel{background:transparent;border:0;border-radius:0;box-shadow:none;padding:.65rem 0}
 .catalogue-body{padding-top:.8rem}
 .catalogue-filters{padding:1rem 1.25rem;border-top:0;margin-top:.75rem;background:var(--paper);border-radius:.75rem}
@@ -360,16 +360,13 @@ figcaption a{text-decoration:underline;text-underline-offset:3px}
 .experience-card-text .card-body{padding-top:1.8rem}
 .experience-enquiry h2{font-size:clamp(1.8rem,3.5vw,2.75rem)}
 .experience-enquiry{padding-block:3rem}
-@media(max-width:1080px){.experience-toolbar{top:var(--catalogue-header-height,84px)}}
 @media(max-width:880px){
- .experience-toolbar{top:var(--catalogue-header-height,76px)}
  .catalogue-filter-fields{gap:1rem}
  .experience-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:600px){
  .photo-hero.experiences-hero{min-height:28rem;padding-block:3rem}
  .experiences-hero h1{font-size:2.3rem}.experiences-hero p{font-size:.88rem}
- .experience-toolbar{position:relative;top:auto;margin-top:0}
  .catalogue-filters{padding:.65rem 1rem 1rem}
  .catalogue-filter-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
  .catalogue-filter-fields label:last-child{grid-column:1/-1}
@@ -1113,10 +1110,15 @@ a:hover>.link-diagonal,a:focus-visible>.link-diagonal{transform:translate(1px,-1
 /* Compact browsing is limited to the mobile Experiences directory. */
 .experience-quick-categories{display:none}
 @media(max-width:600px){
- .experience-quick-categories{display:flex;gap:.45rem;overflow-x:auto;padding:.65rem 2px .3rem;scroll-padding-inline:2px}
- .experience-quick-categories button{flex-shrink:0;min-height:44px;padding:.5rem .8rem;border:1px solid var(--line);border-radius:var(--radius-pill);background:transparent;color:var(--ink-soft);font:inherit;font-size:.72rem;cursor:pointer}
- .experience-quick-categories button[aria-pressed="true"]{background:var(--cream);border-color:var(--muted);color:var(--ink)}
- .experience-quick-categories button:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+ .catalogue-filters{padding:1rem;background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);margin-top:.75rem}
+ .experience-quick-categories{display:flex;flex-wrap:wrap;column-gap:1.2rem;row-gap:.1rem;padding:0 0 .85rem;margin:0 0 1.1rem;border-bottom:1px solid var(--line)}
+ .catalogue-category-label{flex-basis:100%;margin-bottom:.25rem;font-size:.72rem;line-height:1.5;letter-spacing:.02em;color:var(--muted)}
+ .experience-quick-categories button{min-width:0;min-height:44px;padding:.5rem 0;border:0;border-radius:0;background:transparent;color:var(--ink-soft);font:inherit;font-size:.78rem;line-height:1.5;cursor:pointer}
+ .experience-quick-categories button[aria-pressed="true"]{color:var(--terra-d);text-decoration:underline;text-decoration-color:var(--terra);text-decoration-thickness:1.5px;text-underline-offset:.45rem}
+ .experience-quick-categories button:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+ .catalogue-filter-fields select{background-color:var(--cream)}
+ .catalogue-filter-fields label{gap:.65rem}
+ .catalogue-filter-fields select:focus-visible{outline:1px solid var(--ink-soft);outline-offset:2px}
  .experience-catalogue .experience-grid{gap:0}
  .experience-catalogue .experience-card{border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;padding:1rem 0;box-shadow:none;transform:none}
  .experience-catalogue .experience-card>.card-main{display:grid;grid-template-columns:100px minmax(0,1fr);gap:1rem;align-items:start;height:auto}

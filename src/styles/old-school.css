@@ -1,7 +1,7 @@
 /* Branch experiment: established editorial styling over the current site.
    Palette, content, layout, spacing and component behaviour stay unchanged. */
 :root{
-  --font-display:'Libre Caslon Display',Georgia,serif;
+  --font-display:'Libre Caslon Text',Georgia,serif;
   --radius:2px;
   --radius-lg:2px;
   --radius-pill:2px;
@@ -9,9 +9,9 @@
   --shadow-soft:none;
 }
 
-/* This historical display face has one weight; avoid synthetic bold. */
-h1,h2,h3,h4{font-weight:400!important}
-.not-found-copy .not-found-code{font-weight:400}
+/* The text cut provides sturdier strokes and a genuine bold heading weight. */
+h1,h2,h3,h4{font-weight:700!important}
+.not-found-copy .not-found-code{font-weight:700}
 
 /* Radius-only overrides cover the hardcoded responsive corner treatments.
    Genuine circles (viewer controls, menu toggle, dots and sun) are retained. */

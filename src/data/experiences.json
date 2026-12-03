@@ -56,7 +56,9 @@
         "label": "A quieter outing",
         "reason": "Set aside another evening for a calmer view of the upper Zambezi."
       }
-    ]
+    ],
+    "supportingMedia": "white-water-rafting-support",
+    "supportingAlt": "Rafters in helmets and life jackets paddling through white water on the Zambezi River"
   },
   {
     "slug": "helicopter-flight",
@@ -115,7 +117,9 @@
         "label": "Time on the river",
         "reason": "Spend an evening on the upper Zambezi to see the landscape from water level."
       }
-    ]
+    ],
+    "supportingMedia": "helicopter-flight-support",
+    "supportingAlt": "A scenic-flight helicopter above the Zambezi beside the spray of Victoria Falls"
   },
   {
     "slug": "sunset-cruise",
@@ -174,14 +178,16 @@
         "label": "Explore by day",
         "reason": "Make a rainforest walk the main event on another part of your stay."
       }
-    ]
+    ],
+    "supportingMedia": "sunset-cruise-support",
+    "supportingAlt": "A cruise boat on the upper Zambezi with islands and Victoria Falls spray beyond"
   },
   {
     "slug": "game-drives",
     "title": "Zambezi National Park game drive",
     "category": "Wildlife",
     "summary": "Explore the woodland and river country near Victoria Falls in a guided safari vehicle.",
-    "alt": "Elephants gathered beside the water",
+    "alt": "A lion drinking from a waterhole, photographed on safari in Zambezi National Park",
     "duration": "Morning or afternoon",
     "difficulty": "Vehicle-based safari",
     "featured": false,
@@ -219,7 +225,7 @@
     "group": "wildlife",
     "region": "zimbabwe",
     "tags": [],
-    "media": "wildlife-preview",
+    "media": "game-drives-hero",
     "timeCategory": "half-day",
     "location": "Zambezi National Park",
     "relatedSuggestions": [
@@ -233,7 +239,9 @@
         "label": "A river perspective",
         "reason": "Look for riverbank wildlife during a relaxed outing on the upper Zambezi."
       }
-    ]
+    ],
+    "supportingMedia": "game-drives-support",
+    "supportingAlt": "Hippos grazing beside the river on a Zambezi National Park safari"
   },
   {
     "slug": "bungee-bridge",
@@ -292,7 +300,9 @@
         "label": "Compare the setting",
         "reason": "Consider a gorge swing away from the bridge activity platform."
       }
-    ]
+    ],
+    "supportingMedia": "bungee-bridge-support",
+    "supportingAlt": "A harnessed participant beneath Victoria Falls Bridge"
   },
   {
     "slug": "chobe-day-trip",
@@ -351,7 +361,9 @@
         "label": "Another day in Victoria Falls",
         "reason": "Leave a separate morning or afternoon for the rainforest viewpoints."
       }
-    ]
+    ],
+    "supportingMedia": "chobe-day-trip-support",
+    "supportingAlt": "Elephants gathered beside the Chobe River."
   },
   {
     "slug": "elephant-encounter",
@@ -410,7 +422,9 @@
         "label": "Another conservation visit",
         "reason": "Learn about wild vultures during the lodge’s published visitor programme."
       }
-    ]
+    ],
+    "supportingMedia": "elephant-encounter-support",
+    "supportingAlt": "Elephants together in the water at the sanctuary."
   },
   {
     "slug": "village-tour",
@@ -469,7 +483,9 @@
         "label": "A town perspective",
         "reason": "Explore the streets and markets of Chinotimba with a local guide."
       }
-    ]
+    ],
+    "supportingMedia": "village-tour-support",
+    "supportingAlt": "Visitors entering a thatched homestead during a village visit."
   },
   {
     "slug": "guided-falls-tour",
@@ -532,7 +548,9 @@
         "label": "Return after dark",
         "reason": "Check whether your dates coincide with a guided full-moon viewing."
       }
-    ]
+    ],
+    "supportingMedia": "travel-guide-hero",
+    "supportingAlt": "Victoria Falls seen through trees along the rainforest viewpoints"
   },
   {
     "slug": "the-boma-dining",
@@ -591,7 +609,9 @@
         "label": "Dinner on the river",
         "reason": "Consider a meal on board instead of an evening dinner-and-drum programme."
       }
-    ]
+    ],
+    "supportingMedia": "the-boma-dining-support",
+    "supportingAlt": "Colourful tables inside The Boma dinner venue."
   },
   {
     "slug": "gorge-swing",
@@ -649,7 +669,9 @@
         "label": "A longer forest outing",
         "reason": "Follow a guided course of slides, trails and a rope bridge."
       }
-    ]
+    ],
+    "supportingMedia": "gorge-swing-support",
+    "supportingAlt": "Two visitors taking a tandem gorge swing above Batoka Gorge."
   },
   {
     "slug": "gorge-zipline",
@@ -707,7 +729,9 @@
         "label": "More time in the forest",
         "reason": "Choose a multi-stage guided course through the gorge woodland."
       }
-    ]
+    ],
+    "supportingMedia": "gorge-zipline-support",
+    "supportingAlt": "Visitors riding the gorge zipline above the river."
   },
   {
     "slug": "livingstone-island-devils-pool",
@@ -767,7 +791,9 @@
         "label": "A view from above",
         "reason": "Take in the islands, waterfall and gorge from an aerial perspective."
       }
-    ]
+    ],
+    "supportingMedia": "livingstone-island-devils-pool-support",
+    "supportingAlt": "A rainbow above Victoria Falls viewed from Livingstone Island."
   },
   {
     "slug": "vulture-culture",
@@ -827,7 +853,9 @@
         "label": "Compare conservation programmes",
         "reason": "Ask about the sanctuary’s current visitor programme and animal-care approach."
       }
-    ]
+    ],
+    "supportingMedia": "vulture-culture-support",
+    "supportingAlt": "Visitors observing a guide and wild vultures at the Victoria Falls Safari Lodge conservation programme"
   },
   {
     "slug": "simunye-theatre",
@@ -885,7 +913,9 @@
         "label": "Another evening idea",
         "reason": "On suitable full-moon dates, consider a guided visit to the Falls after dark."
       }
-    ]
+    ],
+    "supportingMedia": "simunye-theatre-support",
+    "supportingAlt": "Seating and the performance stage at Simunye Theatre."
   },
   {
     "slug": "art-galleries-crafts",
@@ -949,7 +979,9 @@
         "label": "A guided local visit",
         "reason": "Learn about Chinotimba’s streets and markets with a local guide."
       }
-    ]
+    ],
+    "supportingMedia": "art-galleries-crafts-support",
+    "supportingAlt": "Stone sculptures displayed outdoors at AVAC Arts in Victoria Falls."
   },
   {
     "slug": "canoe-safari",
@@ -1009,7 +1041,9 @@
         "label": "Explore on land",
         "reason": "See another side of the national park during a guided game drive."
       }
-    ]
+    ],
+    "supportingMedia": "canoe-safari-support",
+    "supportingAlt": "Two paddlers on a guided Zambezi canoe safari."
   },
   {
     "slug": "dinner-cruise",
@@ -1069,7 +1103,9 @@
         "label": "A different dinner setting",
         "reason": "Consider a Zimbabwean dinner with an interactive drumming programme."
       }
-    ]
+    ],
+    "supportingMedia": "dinner-cruise-support",
+    "supportingAlt": "A table set for dinner on a Zambezi cruise at sunset."
   },
   {
     "slug": "lunar-rainbow",
@@ -1131,7 +1167,9 @@
         "label": "Another evening on the water",
         "reason": "Reserve a separate evening for sunset and dinner on the upper Zambezi."
       }
-    ]
+    ],
+    "supportingMedia": "lunar-rainbow-support",
+    "supportingAlt": "A moonlit rainbow in the spray above Victoria Falls."
   },
   {
     "slug": "canopy-tour",
@@ -1191,7 +1229,9 @@
         "label": "A different gorge view",
         "reason": "Try a face-down harness flight above the river."
       }
-    ]
+    ],
+    "supportingMedia": "canopy-tour-support",
+    "supportingAlt": "A canopy-tour guide helping a visitor at the zipline platform."
   },
   {
     "slug": "jet-boat",
@@ -1253,7 +1293,9 @@
         "label": "A calmer river outing",
         "reason": "See the wooded islands upstream on another evening of your stay."
       }
-    ]
+    ],
+    "supportingMedia": "jet-boat-support",
+    "supportingAlt": "A yellow Shearwater jet boat turning through white water in Batoka Gorge"
   },
   {
     "slug": "flying-fox",
@@ -1313,7 +1355,9 @@
         "label": "A guided forest course",
         "reason": "Follow several slides and walkways through the gorge woodland."
       }
-    ]
+    ],
+    "supportingMedia": "flying-fox-support",
+    "supportingAlt": "A visitor suspended above the gorge on the Flying Fox."
   },
   {
     "slug": "bicycle-tour",
@@ -1373,7 +1417,9 @@
         "label": "Look closer at a landmark",
         "reason": "Explore the bridge’s construction story on a separate guided tour."
       }
-    ]
+    ],
+    "supportingMedia": "bicycle-tour-support",
+    "supportingAlt": "A cyclist riding past a large baobab tree."
   },
   {
     "slug": "township-tour",
@@ -1433,7 +1479,9 @@
         "label": "Add a hosted meal",
         "reason": "Consider the combined lunch and village programme for another day."
       }
-    ]
+    ],
+    "supportingMedia": "township-tour-support",
+    "supportingAlt": "A local guide accompanying visitors through a township market."
   },
   {
     "slug": "cultural-connection",
@@ -1493,7 +1541,9 @@
         "label": "Explore local town life",
         "reason": "Take a guided introduction to Chinotimba’s neighbourhood streets and markets."
       }
-    ]
+    ],
+    "supportingMedia": "cultural-connection-support",
+    "supportingAlt": "Guests visiting a rural homestead on the cultural experience."
   },
   {
     "slug": "historic-bridge-tour",
@@ -1553,6 +1603,8 @@
         "label": "Bridge adventure options",
         "reason": "Explore the jump and swing options if you want an activity at height."
       }
-    ]
+    ],
+    "supportingMedia": "historic-bridge-tour-support",
+    "supportingAlt": "The steel catwalk beneath Victoria Falls Bridge above the gorge"
   }
 ]

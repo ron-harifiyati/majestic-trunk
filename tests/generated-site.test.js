@@ -171,6 +171,27 @@ test('experience detail enquiries preserve the selected activity and visitor-onl
   if(e.slug==='vulture-culture')assert.ok(panel.includes('Ask about visiting'));
  }
 });
+test('experience and dining overviews use their own supporting photo and compact catalogue recommendations',()=>{
+ const media=JSON.parse(fs.readFileSync('src/data/media.json','utf8'));
+ const recommend=require('../scripts/catalogue-recommendations');
+ for(const [dataFile,route,type] of [['experiences','experiences','experiences'],['dining','eat-drink','dining']]){
+  const entries=JSON.parse(fs.readFileSync(`src/data/${dataFile}.json`,'utf8'));
+  const recommendations=recommend(entries,type);
+  for(const entry of entries){
+   const html=fs.readFileSync(`dist/${route}/${entry.slug}/index.html`,'utf8');
+   assert.ok(entry.supportingMedia&&entry.supportingAlt,`${entry.slug}: supporting photo required`);
+   assert.notEqual(media[entry.supportingMedia].file,media[entry.media].file,`${entry.slug}: hero repeated`);
+   const overview=html.match(/<figure class="detail-overview-photo">([\s\S]*?)<\/figure>/)?.[1];
+   assert.ok(overview,`${entry.slug}: missing supporting figure`);
+   assert.ok(overview.includes(`src="/assets/img/${media[entry.supportingMedia].file}"`));
+   assert.equal(entities(overview.match(/alt="([^"]+)"/)[1]),entry.supportingAlt);
+   const cards=[...html.matchAll(/<article class="card experience-related-card">([\s\S]*?)<\/article>/g)].map(([,card])=>card);
+   assert.equal(cards.length,2);
+   assert.deepEqual(cards.map(card=>card.match(/href="([^"]+)"/)[1]),recommendations.get(entry.slug).map(other=>`/${route}/${other.slug}/`));
+   assert.ok(cards.every(card=>!/<p(?:\s|>)/.test(card)),'Recommendations should remain compact');
+  }
+ }
+});
 test('stay and dining detail actions keep the correct property or venue destination',()=>{
  for(const [dataFile,route,panelClass] of [['lodges','stay','stay-enquiry-panel'],['dining','eat-drink','dining-visit-panel']]){
   const entries=JSON.parse(fs.readFileSync(`src/data/${dataFile}.json`,'utf8'));
